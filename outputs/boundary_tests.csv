@@ -1,0 +1,6 @@
+case,status,observation,result
+empty input,PASS,Input must contain at least one value.,
+single value,PASS,,7.0
+zero,PASS,,0.0
+negative values,PASS,,-3.0
+duplicate values,PASS,,3.0

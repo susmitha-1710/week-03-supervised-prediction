@@ -1,0 +1,6 @@
+{
+  "selected_model": "Polynomial regression (degree 2)",
+  "held_out_test_MAE": 0.954166301197871,
+  "held_out_test_RMSE": 1.1733548824596702,
+  "held_out_test_R2": 0.9650113094524764
+}
