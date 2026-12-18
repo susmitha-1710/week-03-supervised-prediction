@@ -1,0 +1,33 @@
+WEEK 03 — ACTUAL RUN SUMMARY
+
+Classification: built-in scikit-learn wine dataset
+Features: 13 measured wine attributes; target: three wine classes.
+Validation comparison:
+              model  validation_accuracy
+Logistic Regression             1.000000
+                KNN             0.972222
+                SVM             0.972222
+Selected classifier: Logistic Regression
+Held-out test accuracy: 0.9722
+
+Regression: self-created synthetic numeric dataset (120 rows).
+Feature: x; target: y = 2.5*x^2 + 1.7*x + 4 + random noise.
+Validation comparison:
+                           model  validation_MAE  validation_RMSE  validation_R2
+Polynomial regression (degree 2)        1.048191         1.315384       0.962591
+               Linear regression        5.350764         5.982275       0.226249
+            Dummy mean regressor        6.331258         6.978781      -0.052998
+Selected regressor and held-out metrics: {'selected_model': 'Polynomial regression (degree 2)', 'held_out_test_MAE': 0.954166301197871, 'held_out_test_RMSE': 1.1733548824596702, 'held_out_test_R2': 0.9650113094524764}
+
+Boundary checks:
+            case status                            observation  result
+     empty input   PASS Input must contain at least one value.     NaN
+    single value   PASS                                    NaN     7.0
+            zero   PASS                                    NaN     0.0
+ negative values   PASS                                    NaN    -3.0
+duplicate values   PASS                                    NaN     3.0
+
+Observation: polynomial regression is expected to represent the curved
+quadratic pattern better than a straight-line model. Classification
+predicts one of three named wine categories; regression predicts a
+continuous numeric value. Results apply only to these teaching datasets.
